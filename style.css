@@ -1,0 +1,152 @@
+body {
+  user-select: none;
+  background-color: grey;
+}
+
+.letter-style {
+  font-size: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.resultBox {
+  font-size: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.myScore {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.compScore {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .box1 {
+    margin-left: 25vw;
+    margin-top: 7vh;
+  }
+  .box2 {
+    margin-left: 25vw;
+  }
+  .box3 {
+    margin-left: 25vw;
+  }
+  .box {
+    height: 150px;
+    width: 150px;
+  }
+  .resultBox {
+    width: 600px;
+    margin-left: 15vw;
+  }
+  .myScore {
+    margin-left: -13vw;
+    width: 280px;
+  }
+  .compScore {
+    width: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .box1 {
+    margin-left: 20vw;
+    margin-top: 15vh;
+  }
+  .box2 {
+    margin-left: 20vw;
+  }
+  .box3 {
+    margin-left: 20vw;
+  }
+  .box {
+    height: 100px;
+    width: 100px;
+  }
+  .resultBox {
+    width: 500px;
+    margin-left: 5vw;
+  }
+  .myScore {
+    margin-left: -23vw;
+    width: 230px;
+  }
+  .compScore {
+    width: 230px;
+  }
+}
+
+@media (max-width: 600px) {
+  .box1 {
+    margin-left: 20vw;
+    margin-top: 15vh;
+  }
+  .box2 {
+    margin-left: 20vw;
+  }
+  .box3 {
+    margin-left: 20vw;
+  }
+  .box {
+    height: 100px;
+    width: 100px;
+  }
+  .resultBox {
+    width: 500px;
+    margin-left: 5vw;
+  }
+  .myScore {
+    margin-left: -23vw;
+    width: 230px;
+  }
+  .compScore {
+    width: 230px;
+  }
+}
+@media (max-width: 400px) {
+  .box1 {
+    margin-left: 8vw;
+    margin-top: 15vh;
+  }
+  .box2 {
+    margin-left: 8vw;
+  }
+  .box3 {
+    margin-left: 8vw;
+  }
+  .box {
+    height: 80px;
+    width: 80px;
+  }
+  .resultBox {
+    width: 240px;
+    margin-left: 5vw;
+    font-size: 14px;
+    line-height: 18px;
+    height: 40px;
+    margin-top: 10vh;
+  }
+  .myScore {
+    margin-left: -23vw;
+    width: 80px;
+    height: 30px;
+    font-size: 10px;
+    padding-right: 15px;
+  }
+  .compScore {
+    width: 100px;
+    height: 30px;
+    font-size: 10px;
+    padding-right: 10px;
+  }
+}
